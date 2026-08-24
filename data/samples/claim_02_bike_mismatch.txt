@@ -1,0 +1,44 @@
+INSURANCE CLAIM REPORT
+======================
+Claim Number    : VCI-2024-00199
+Policy Number   : HMP-3341-XYZ
+Date of Loss    : 2024-07-20
+Date Filed      : 2024-07-22
+Claimant        : Priya Nair
+Contact         : +91-91234-56789
+
+VEHICLE DETAILS
+---------------
+Make / Model    : Royal Enfield Classic 350 (2021)
+Registration    : MH-12-AB-7801
+Odometer        : 8,200 km
+
+INCIDENT DESCRIPTION
+--------------------
+The insured motorcycle was parked near the claimant's residence during
+heavy monsoon rains on 20-Jul-2024. Floodwater from the adjacent drain
+overflowed and inundated the street. The motorcycle was submerged in
+approximately 12 inches of muddy floodwater for an estimated 3 hours
+before the claimant could arrange recovery. Debris carried by floodwater
+is observed around the vehicle.
+
+CLAIMED DAMAGE
+--------------
+Primary Damage  : Water / Flood Damage
+Severity        : Medium — engine and electrical system compromised
+Components      : Engine (hydro-locked due to water ingress), electrical
+                  wiring harness (corroded terminals), fuel system
+                  (contaminated tank), exhaust system (water ingress),
+                  chrome parts (rust onset observed)
+
+COVERAGE TYPE   : Standard Motor Vehicle Insurance (Comprehensive + Flood Rider)
+CLAIMED AMOUNT  : INR 42,000 (approx. USD 505)
+ESTIMATE SOURCE : Royal Enfield Authorised Workshop — Chennai
+
+ADJUSTER NOTES
+--------------
+Photographs submitted by claimant show vehicle standing in floodwater on
+a residential street consistent with monsoon flooding. Debris visible in
+water around motorcycle. Scene consistent with reported incident.
+One prior claim filed 18 months ago (windshield — fully settled).
+No fraud indicators at this stage; independent workshop inspection recommended.

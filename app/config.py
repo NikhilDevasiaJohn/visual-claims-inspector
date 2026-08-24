@@ -1,5 +1,9 @@
 import pathlib
 
+from dotenv import load_dotenv
+
+load_dotenv(pathlib.Path(__file__).parent.parent / ".env")
+
 MODEL = "gpt-4o-mini"
 
 COST_INPUT_PER_1K = 0.000150

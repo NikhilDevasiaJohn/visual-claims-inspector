@@ -1,0 +1,38 @@
+INSURANCE CLAIM REPORT
+======================
+Claim Number    : VCI-2024-00142
+Policy Number   : MCP-9982-JKL
+Date of Loss    : 2024-07-15
+Date Filed      : 2024-07-16
+Claimant        : Arjun Mehta
+Contact         : +91-98765-43210
+
+VEHICLE DETAILS
+---------------
+Make / Model    : Honda CBR 500R (2022)
+Registration    : KA-05-HG-7831
+Odometer        : 12,450 km
+
+INCIDENT DESCRIPTION
+--------------------
+The insured motorcycle was involved in a frontal collision with a stationary
+vehicle at a traffic junction. The impact caused severe damage to the front
+fairing, headlight assembly, and front fork. Debris was scattered around the
+motorcycle at the scene. The rider sustained minor injuries and was treated
+at the scene.
+
+CLAIMED DAMAGE
+--------------
+Primary Damage  : Bodywork / Front Fairing Damage
+Severity        : High — structural damage observed
+Components      : Front fairing (cracked and dislodged), headlight assembly
+                  (broken), front fender (dented), handlebar (bent)
+
+COVERAGE TYPE   : Comprehensive Motor Vehicle Insurance
+CLAIMED AMOUNT  : INR 85,000 (approx. USD 1,020)
+ESTIMATE SOURCE : Authorized Honda Service Center — Bangalore
+
+ADJUSTER NOTES
+--------------
+Photographs submitted. Scene consistent with a frontal impact event.
+No prior claims on this policy in the last 24 months.
